@@ -1,0 +1,46 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+#inputSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    border: 1px solid black;
+    padding: 2rem;
+}
+
+.formItem{
+    margin: 1rem;
+}
+
+ul{
+    border: 1px solid black;
+    max-height: 10rem;
+    overflow: auto;
+}
+
+li{
+    list-style-type: none;
+    text-align: left;
+}
+
+footer{
+    margin-top: auto;
+}
